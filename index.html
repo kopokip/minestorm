@@ -29,9 +29,26 @@
         <div class="hero-note"><span class="note-line"></span> СБОРКИ ИЗ CURSEFORGE · ОТДЕЛЬНЫЕ ИГРОВЫЕ МИРЫ</div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <div class="orb orb-one"></div><div class="orb orb-two"></div>
-        <div class="cube cube-back"></div><div class="cube cube-front"></div>
-        <div class="art-label"><b>01</b><span>EXPLORE<br>THE UNKNOWN</span></div>
+        <div class="emblem-glow"></div>
+        <svg class="server-emblem" viewBox="0 0 420 440" role="img" aria-label="Уникальный знак MineStorm">
+          <defs>
+            <linearGradient id="shieldFill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c456b"/><stop offset=".55" stop-color="#14243e"/><stop offset="1" stop-color="#11182d"/></linearGradient>
+            <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9be6ff"/><stop offset=".52" stop-color="#61c4ff"/><stop offset="1" stop-color="#9184ff"/></linearGradient>
+            <linearGradient id="bolt" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#e4fbff"/><stop offset="1" stop-color="#61c4ff"/></linearGradient>
+            <filter id="glow"><feGaussianBlur stdDeviation="9" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <path d="M210 24 365 112 365 286 210 376 55 286 55 112Z" fill="#61c4ff" opacity=".08" filter="url(#glow)"/>
+          <path d="M210 38 350 118 350 278 210 359 70 278 70 118Z" fill="url(#shieldFill)" stroke="url(#edge)" stroke-width="2.5"/>
+          <path d="M210 58 331 127 331 266 210 336 89 266 89 127Z" fill="none" stroke="#9bdfff" stroke-opacity=".2"/>
+          <path d="M132 145 210 100 288 145 288 235 210 280 132 235Z" fill="#0a1424" stroke="#61c4ff" stroke-opacity=".65" stroke-width="2"/>
+          <path d="M132 145 210 190 288 145M210 190V280" fill="none" stroke="#61c4ff" stroke-opacity=".55" stroke-width="2"/>
+          <path d="m224 119-43 75h31l-17 63 58-88h-34l20-50Z" fill="url(#bolt)" filter="url(#glow)"/>
+          <path d="M155 305h110" stroke="#9184ff" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+          <circle cx="105" cy="118" r="5" fill="#b7efff"/><circle cx="315" cy="118" r="5" fill="#a99cff"/>
+          <path d="M105 318 127 331M315 318 293 331" stroke="#61c4ff" stroke-width="2" opacity=".7"/>
+          <text x="210" y="410" text-anchor="middle" fill="#d9f5ff" font-family="Montserrat,Arial,sans-serif" font-size="17" font-weight="900" letter-spacing="7">MINESTORM</text>
+        </svg>
+        <div class="emblem-caption"><span>MS / CORE</span><b>СТИХИЯ В ТВОИХ РУКАХ</b></div>
       </div>
       <div class="hero-bottom"><span>01 / WELCOME TO MINESTORM</span><span>SCROLL TO EXPLORE ↓</span></div>
     </section>
