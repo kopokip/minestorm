@@ -1,15 +1,69 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MineStorm — Minecraft Network</title><link rel="stylesheet" href="style.css"></head>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="MineStorm — сеть модовых серверов Minecraft 1.16.5. Выбирай сборку и открывай новые миры.">
+  <title>MineStorm — Modded Minecraft Network</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 <body>
-<header><a class="logo" href="#">MINE<span>STORM</span></a><nav><a href="#packs">Сборки</a><a href="#news">Новости</a><a href="#status">Статус</a><a href="#about">О проекте</a></nav></header>
-<main>
-<section class="hero"><p class="tag">MODDED MINECRAFT NETWORK · 1.16.5</p><h1>ТВОЯ СБОРКА.<br><span>ТВОЙ МИР.</span></h1><p>Открывай новые миры, исследуй модификации и играй вместе с друзьями на MineStorm.</p><a class="button" href="#packs">ВЫБРАТЬ СБОРКУ</a></section>
-<section id="packs"><p class="tag">ВЫБИРАЙ СВОЁ ПРИКЛЮЧЕНИЕ</p><h2>Сборки MineStorm</h2><div class="grid">
-<article><small>01 / CURSEFORGE</small><h3>Сборка №1</h3><p>Описание первой сборки добавим после её выбора.</p><b>Minecraft 1.16.5 · Forge</b></article>
-<article><small>02 / CURSEFORGE</small><h3>Сборка №2</h3><p>Отдельный модовый мир и собственный прогресс.</p><b>Minecraft 1.16.5 · Forge</b></article>
-<article><small>03 / СКОРО</small><h3>Сборка №3</h3><p>Новая сборка появится здесь позже.</p><b>В разработке</b></article>
-<article><small>04 / СКОРО</small><h3>Сборка №4</h3><p>Новая сборка появится здесь позже.</p><b>В разработке</b></article></div></section>
-<section id="news" class="band"><p class="tag">ПОСЛЕДНИЕ СОБЫТИЯ</p><h2>Новости проекта</h2><p>Сайт MineStorm запущен. Скоро здесь появятся новости о сборках и обновлениях.</p></section>
-<section id="status"><p class="tag">СОСТОЯНИЕ СЕТИ</p><h2>Статус серверов</h2><p>Статус серверов подключим после запуска игровых серверов.</p></section>
-<section id="about" class="band"><p class="tag">О ПРОЕКТЕ</p><h2>Добро пожаловать в MineStorm</h2><p>MineStorm — сеть отдельных модовых серверов Minecraft. Для каждой сборки будут свои моды, настройки и игровой мир. Управлять установкой сборок планируется через собственный лаунчер.</p></section>
-</main><footer>© 2026 MineStorm Network · Неофициальный проект сообщества Minecraft.</footer></body></html>
+  <div class="topline"></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="MineStorm — главная"><span class="brand-mark">M</span><span>MINE<strong>STORM</strong><small>MODDED NETWORK</small></span></a>
+    <nav class="main-nav" aria-label="Главная навигация">
+      <a href="#packs">Сборки</a><a href="#features">Возможности</a><a href="#news">Новости</a><a href="#about">О проекте</a>
+    </nav>
+    <a class="header-button" href="#packs">Выбрать сборку <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="live-dot"></span> MINECRAFT MODDED NETWORK <i>•</i> 1.16.5</div>
+        <h1>ТВОЙ МИР.<br><em>ТВОИ ПРАВИЛА.</em></h1>
+        <p class="hero-copy">Исследуй новые измерения, открывай моды и выбирай собственное приключение. Несколько миров — одна сеть MineStorm.</p>
+        <div class="hero-actions"><a class="primary-button" href="#packs">СМОТРЕТЬ СБОРКИ <span>→</span></a><a class="text-button" href="#about">Узнать о проекте <span>↗</span></a></div>
+        <div class="hero-note"><span class="note-line"></span> СБОРКИ ИЗ CURSEFORGE · ОТДЕЛЬНЫЕ ИГРОВЫЕ МИРЫ</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="cube cube-back"></div><div class="cube cube-front"></div>
+        <div class="art-label"><b>01</b><span>EXPLORE<br>THE UNKNOWN</span></div>
+      </div>
+      <div class="hero-bottom"><span>01 / WELCOME TO MINESTORM</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="stats" aria-label="Информация о проекте">
+      <div><strong>1.16.5</strong><span>ВЕРСИЯ MINECRAFT</span></div>
+      <div><strong>CURSEFORGE</strong><span>ИСТОЧНИК СБОРОК</span></div>
+      <div><strong>MODDED</strong><span>ФОРМАТ СЕТИ</span></div>
+      <div><strong>∞</strong><span>МИРОВ ДЛЯ ИССЛЕДОВАНИЯ</span></div>
+    </section>
+
+    <section class="section packs-section" id="packs">
+      <div class="section-heading"><div><div class="eyebrow">01 — НАЙДИ СВОЁ ПРИКЛЮЧЕНИЕ</div><h2>ВЫБИРАЙ <em>СБОРКУ</em></h2></div><p>Каждая сборка — отдельный игровой мир со своим набором модификаций и атмосферой.</p></div>
+      <div class="pack-grid">
+        <article class="pack-card pack-featured"><div class="pack-visual visual-tech"><span class="visual-code">MS / 001</span><div class="visual-symbol">✦</div><span class="visual-caption">NEW WORLD</span></div><div class="pack-info"><div class="pack-meta"><span>CURSEFORGE</span><span class="status-soon">СКОРО</span></div><h3>ПЕРВАЯ СБОРКА</h3><p>Описание, список модов и особенности появятся после выбора сборки.</p><div class="pack-footer"><span>MINECRAFT 1.16.5</span><span>FORGE</span></div></div></article>
+        <article class="pack-card"><div class="pack-visual visual-wild"><span class="visual-code">MS / 002</span><div class="visual-symbol">⌁</div><span class="visual-caption">WILD LANDS</span></div><div class="pack-info"><div class="pack-meta"><span>CURSEFORGE</span><span class="status-soon">СКОРО</span></div><h3>ВТОРАЯ СБОРКА</h3><p>Новый набор модификаций и отдельный мир для исследования.</p><div class="pack-footer"><span>MINECRAFT 1.16.5</span><span>FORGE</span></div></div></article>
+        <article class="pack-card"><div class="pack-visual visual-magic"><span class="visual-code">MS / 003</span><div class="visual-symbol">◇</div><span class="visual-caption">UNKNOWN REALM</span></div><div class="pack-info"><div class="pack-meta"><span>В РАЗРАБОТКЕ</span><span class="status-soon">СКОРО</span></div><h3>ТРЕТЬЯ СБОРКА</h3><p>Следующий мир MineStorm. Подробности будут объявлены позже.</p><div class="pack-footer"><span>ПОДРОБНОСТИ СКОРО</span><span>—</span></div></div></article>
+      </div>
+      <p class="section-footnote">* Карточки пока демонстрационные. Реальные сборки, версии и кнопки запуска добавим после подготовки серверов и лаунчера.</p>
+    </section>
+
+    <section class="feature-band" id="features"><div class="feature-inner"><div><div class="eyebrow">02 — ОДНА СЕТЬ, МНОГО МИРОВ</div><h2>ИГРАЙ<br><em>ПО-СВОЕМУ</em></h2></div><div class="feature-list">
+      <div class="feature-item"><span>01</span><div><h3>Отдельные сборки</h3><p>У каждой сборки собственные моды, конфигурации и игровой мир.</p></div></div>
+      <div class="feature-item"><span>02</span><div><h3>CurseForge</h3><p>Планируем использовать сборки из каталога CurseForge с проверкой совместимости.</p></div></div>
+      <div class="feature-item"><span>03</span><div><h3>Свой лаунчер</h3><p>В перспективе — единое место для установки и запуска выбранных сборок.</p></div></div>
+    </div></div></section>
+
+    <section class="section news-section" id="news"><div class="section-heading"><div><div class="eyebrow">03 — БУДЬ В КУРСЕ</div><h2>НОВОСТИ <em>ПРОЕКТА</em></h2></div><p>Здесь будут появляться объявления о запуске миров, новых сборках и обновлениях MineStorm.</p></div><article class="news-card"><div class="news-date">12.12.2026 <span>•</span> ОБНОВЛЕНИЕ ПРОЕКТА</div><h3>MineStorm готовится к запуску</h3><p>Сайт обновлён. Сейчас мы готовим структуру модовой сети и выбираем первые сборки.</p><span class="news-number">NEWS / 001</span></article></section>
+
+    <section class="about-section" id="about"><div class="about-mark">MS<span>.</span></div><div><div class="eyebrow">04 — О MINESTORM</div><h2>БОЛЬШЕ, ЧЕМ<br><em>ОДИН СЕРВЕР</em></h2><p>MineStorm — проект модовой сети Minecraft. Наша идея — собрать в одном месте несколько независимых игровых миров на основе модпаков CurseForge. Выбирай интересную сборку и погружайся в её приключение.</p></div></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">M</span><span>MINE<strong>STORM</strong><small>MODDED NETWORK</small></span></a><span>© 2026 MINESTORM. НЕОФИЦИАЛЬНЫЙ ПРОЕКТ СООБЩЕСТВА.</span><a href="#">НАВЕРХ ↑</a></footer>
+</body>
+</html>
