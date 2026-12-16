@@ -10,7 +10,6 @@
 </head>
 <body>
   <div class="topline"></div>
-
   <header class="site-header">
     <a class="brand" href="#" aria-label="MineStorm — главная">
       <span class="brand-mark">M</span>
@@ -24,7 +23,6 @@
     </nav>
     <a class="header-button" href="#packs">Подключиться <span>↗</span></a>
   </header>
-
   <main>
     <section class="hero">
       <div class="hero-grid"></div>
@@ -62,38 +60,33 @@
       </div>
       <div class="hero-bottom"><span>01 / WELCOME TO MINESTORM</span><span>SCROLL TO EXPLORE ↓</span></div>
     </section>
-
     <section class="stats" aria-label="Информация о проекте">
       <div><strong>1.21.1</strong><span>ВЕРСИЯ MINECRAFT</span></div>
       <div><strong>NEOFORGE</strong><span>ЯДРО СЕРВЕРА</span></div>
       <div><strong>JAVA</strong><span>ИЗДАНИЕ</span></div>
       <div><strong>MS / 001</strong><span>ПЕРВЫЙ МИР</span></div>
     </section>
-
     <section class="section packs-section" id="packs">
       <div class="section-heading">
         <div><div class="eyebrow">01 — НАЙДИ СВОЁ ПРИКЛЮЧЕНИЕ</div><h2>ИГРОВОЙ <em>СЕРВЕР</em></h2></div>
         <p>Подключайся к миру MineStorm. Статус и количество игроков обновляются автоматически.</p>
       </div>
-
       <div class="pack-grid">
         <article class="pack-card pack-featured">
-          <div class="pack-visual visual-tech">
+          <div class="pack-visual visual-tech pack-visual-image">
+            <img src="replication-issues.webp" alt="Обложка сборки Replication Issues">
             <span class="visual-code">MS / 001</span>
-            <div class="visual-symbol">✦</div>
             <span class="visual-caption">REPLICATION ISSUES</span>
           </div>
           <div class="pack-info">
             <div class="pack-meta"><span>MINESTORM NETWORK</span><span class="server-status status-checking" id="server-status"><span class="status-dot"></span>ПРОВЕРКА...</span></div>
             <h3>REPLICATION ISSUES</h3>
             <p>Модовый сервер Minecraft с ядром NeoForge. Версия игры — 1.21.1.</p>
-
             <div class="server-details" aria-live="polite">
               <div class="server-detail"><span>Игроки</span><strong id="server-players">— / —</strong></div>
               <div class="server-detail"><span>Версия сервера</span><strong id="server-version">1.21.1 · NeoForge</strong></div>
               <div class="server-detail"><span>Адрес</span><strong class="server-address">msk1.byteland.ru:20068</strong></div>
             </div>
-
             <div class="server-actions">
               <button class="copy-button" id="copy-ip" type="button">СКОПИРОВАТЬ IP <span>⧉</span></button>
               <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></span>
@@ -102,7 +95,6 @@
             <p class="status-updated" id="status-updated">Статус ещё не проверялся</p>
           </div>
         </article>
-
         <article class="pack-card">
           <div class="pack-visual visual-wild"><span class="visual-code">MS / 002</span><div class="visual-symbol">⌁</div><span class="visual-caption">WILD LANDS</span></div>
           <div class="pack-info">
@@ -112,7 +104,6 @@
             <div class="pack-footer"><span>ПОДРОБНОСТИ СКОРО</span><span>—</span></div>
           </div>
         </article>
-
         <article class="pack-card">
           <div class="pack-visual visual-magic"><span class="visual-code">MS / 003</span><div class="visual-symbol">◇</div><span class="visual-caption">UNKNOWN REALM</span></div>
           <div class="pack-info">
@@ -125,7 +116,6 @@
       </div>
       <p class="section-footnote">Статус проверяется через внешний сервис MC-Status. Из-за кэширования данные могут обновляться с небольшой задержкой.</p>
     </section>
-
     <section class="feature-band" id="features">
       <div class="feature-inner">
         <div><div class="eyebrow">02 — ОДНА СЕТЬ, МНОГО МИРОВ</div><h2>ИГРАЙ<br><em>ПО-СВОЕМУ</em></h2></div>
@@ -136,7 +126,6 @@
         </div>
       </div>
     </section>
-
     <section class="section news-section" id="news">
       <div class="section-heading">
         <div><div class="eyebrow">03 — БУДЬ В КУРСЕ</div><h2>НОВОСТИ <em>ПРОЕКТА</em></h2></div>
@@ -149,7 +138,6 @@
         <span class="news-number">NEWS / 001</span>
       </article>
     </section>
-
     <section class="launcher-section" id="launcher">
       <div class="launcher-inner">
         <div class="launcher-copy">
@@ -166,13 +154,11 @@
         </div>
       </div>
     </section>
-
     <section class="about-section" id="about">
       <div class="about-mark">MS<span>.</span></div>
       <div><div class="eyebrow">05 — О MINESTORM</div><h2>БОЛЬШЕ, ЧЕМ<br><em>ОДИН СЕРВЕР</em></h2><p>MineStorm — проект модовой сети Minecraft. Наша идея — собрать в одном месте несколько независимых игровых миров на основе модпаков. Выбирай интересную сборку и погружайся в её приключение.</p></div>
     </section>
   </main>
-
   <footer>
     <a class="brand footer-brand" href="#"><span class="brand-mark">M</span><span>MINE<strong>STORM</strong><small>MODDED NETWORK</small></span></a>
     <span>© 2026 MINESTORM. НЕОФИЦИАЛЬНЫЙ ПРОЕКТ СООБЩЕСТВА.</span>
@@ -182,11 +168,9 @@
   <script>
     (() => {
       "use strict";
-
       const SERVER_ADDRESS = "msk1.byteland.ru:20068";
       const API_URL = "https://api.mc-status.com/v1/status/java/" + encodeURIComponent(SERVER_ADDRESS);
       const REFRESH_INTERVAL = 60000;
-
       const statusElement = document.getElementById("server-status");
       const playersElement = document.getElementById("server-players");
       const versionElement = document.getElementById("server-version");
@@ -202,15 +186,8 @@
       async function updateServerStatus() {
         setStatus("status-checking", "ПРОВЕРКА...");
         try {
-          const response = await fetch(API_URL, {
-            method: "GET",
-            cache: "no-store"
-          });
-
-          if (!response.ok) {
-            throw new Error("Status API returned " + response.status);
-          }
-
+          const response = await fetch(API_URL, { method: "GET", cache: "no-store" });
+          if (!response.ok) throw new Error("Status API returned " + response.status);
           const data = await response.json();
 
           if (data.online) {
@@ -218,7 +195,6 @@
             const online = data.players && Number.isFinite(data.players.online) ? data.players.online : 0;
             const max = data.players && Number.isFinite(data.players.max) ? data.players.max : "—";
             playersElement.textContent = online + " / " + max;
-
             const reportedVersion = data.version && data.version.name ? data.version.name : "1.21.1 · NeoForge";
             versionElement.textContent = reportedVersion;
           } else {
@@ -226,7 +202,6 @@
             playersElement.textContent = "0 / —";
             versionElement.textContent = "1.21.1 · NeoForge";
           }
-
           updatedElement.textContent = "Последняя проверка: " + new Date().toLocaleTimeString("ru-RU");
         } catch (error) {
           setStatus("status-error", "НЕТ ДАННЫХ");
@@ -244,9 +219,7 @@
         } catch (error) {
           copyFeedback.textContent = "Скопируй адрес: " + SERVER_ADDRESS;
         }
-        window.setTimeout(() => {
-          copyFeedback.textContent = "";
-        }, 3000);
+        window.setTimeout(() => { copyFeedback.textContent = ""; }, 3000);
       });
 
       updateServerStatus();
